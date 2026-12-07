@@ -1,0 +1,21 @@
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Streamlit local cache
+.streamlit/cache/
+.cache/
+
+# 本地数据
+data/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
